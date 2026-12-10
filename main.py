@@ -17,7 +17,7 @@ import os
 REVIEW = (
     "★☆☆☆☆ The vet promised 'just a quick peek' and took my "
     "temperature somewhere no thermometer has any business being. "
-    "One star, and the treat afterwards was clearly a bribe."
+    "One star, and the treat afterwards was clearly hush money."
 )
 
 
